@@ -192,7 +192,18 @@ section.block {
   transition: border-color 200ms ease;
 }
 .feature-card:hover { border-color: var(--line); }
-.feature-icon { font-size: 1.5rem; margin-bottom: 1rem; opacity: 0.9; }
+.feature-icon { margin-bottom: 1rem; }
+.feature-icon svg {
+  width: 28px;
+  height: 28px;
+  display: block;
+  stroke: var(--star);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.9;
+}
+.feature-icon svg .pt { fill: var(--star-bright); stroke: none; }
 .feature-card h3 {
   font-weight: 400;
   font-size: 1.02rem;
